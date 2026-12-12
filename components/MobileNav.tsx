@@ -43,7 +43,7 @@ const MobileNav = () => {
         </svg>
       </button>
       <Transition appear show={navShow} as={Fragment}>
-  <Dialog as="div" onClose={onToggleNav}>
+        <Dialog as="div" onClose={onToggleNav}>
           <TransitionChild
             as={Fragment}
             enter="ease-out duration-300"

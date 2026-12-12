@@ -1,4 +1,3 @@
-
 import Link from '@/components/Link'
 import Tag from '@/components/Tag'
 import siteMetadata from '@/data/siteMetadata'
@@ -11,7 +10,7 @@ export default function Home({ posts }) {
     <>
       {/* Introduction */}
       <section className="border-b border-gray-200 pt-12 pb-12 dark:border-gray-700">
-        <p className="text-xs font-medium tracking-widest text-primary-600 uppercase dark:text-primary-400">
+        <p className="text-primary-600 dark:text-primary-400 text-xs font-medium tracking-widest uppercase">
           Personal Website
         </p>
 
@@ -28,17 +27,11 @@ export default function Home({ posts }) {
         </p>
 
         <div className="mt-6 flex flex-wrap gap-6 text-sm font-medium">
-          <Link
-            href="/about"
-            className="text-primary-600 hover:underline dark:text-primary-400"
-          >
+          <Link href="/about" className="text-primary-600 dark:text-primary-400 hover:underline">
             About me &rarr;
           </Link>
 
-          <Link
-            href="/projects"
-            className="text-primary-600 hover:underline dark:text-primary-400"
-          >
+          <Link href="/projects" className="text-primary-600 dark:text-primary-400 hover:underline">
             My projects &rarr;
           </Link>
         </div>
@@ -47,13 +40,11 @@ export default function Home({ posts }) {
       {/* Selected Projects */}
       <section className="border-b border-gray-200 py-10 dark:border-gray-700">
         <div className="mb-6 flex items-center justify-between">
-          <h2 className="font-serif text-2xl font-semibold">
-            Selected Projects
-          </h2>
+          <h2 className="font-serif text-2xl font-semibold">Selected Projects</h2>
 
           <Link
             href="/projects"
-            className="text-sm text-primary-600 hover:underline dark:text-primary-400"
+            className="text-primary-600 dark:text-primary-400 text-sm hover:underline"
           >
             View all &rarr;
           </Link>
@@ -62,44 +53,40 @@ export default function Home({ posts }) {
         <div className="grid gap-4 sm:grid-cols-2">
           <Link
             href="https://psychflix.pages.dev"
-            className="group rounded-md border border-gray-200 p-5 transition-colors hover:border-primary-500 dark:border-gray-700"
+            className="group hover:border-primary-500 rounded-md border border-gray-200 p-5 transition-colors dark:border-gray-700"
           >
-            <p className="text-xs tracking-wider text-primary-600 uppercase dark:text-primary-400">
+            <p className="text-primary-600 dark:text-primary-400 text-xs tracking-wider uppercase">
               Education & Technology
             </p>
 
-            <h3 className="mt-3 font-serif text-xl font-semibold">
-              Psychflix
-            </h3>
+            <h3 className="mt-3 font-serif text-xl font-semibold">Psychflix</h3>
 
             <p className="mt-2 text-sm leading-relaxed text-gray-500 dark:text-gray-400">
-              An independent initiative to make psychology learning
-              resources more accessible through a curated digital library.
+              An independent initiative to make psychology learning resources more accessible
+              through a curated digital library.
             </p>
 
-            <p className="mt-4 text-sm text-primary-600 dark:text-primary-400">
+            <p className="text-primary-600 dark:text-primary-400 mt-4 text-sm">
               Explore project &rarr;
             </p>
           </Link>
 
           <Link
             href="/projects"
-            className="group rounded-md border border-gray-200 p-5 transition-colors hover:border-primary-500 dark:border-gray-700"
+            className="group hover:border-primary-500 rounded-md border border-gray-200 p-5 transition-colors dark:border-gray-700"
           >
-            <p className="text-xs tracking-wider text-primary-600 uppercase dark:text-primary-400">
+            <p className="text-primary-600 dark:text-primary-400 text-xs tracking-wider uppercase">
               Community & Public Discourse
             </p>
 
-            <h3 className="mt-3 font-serif text-xl font-semibold">
-              Debate Initiative
-            </h3>
+            <h3 className="mt-3 font-serif text-xl font-semibold">Debate Initiative</h3>
 
             <p className="mt-2 text-sm leading-relaxed text-gray-500 dark:text-gray-400">
-              An archived experiment in digital debate, community
-              engagement and the exchange of political and social ideas.
+              An archived experiment in digital debate, community engagement and the exchange of
+              political and social ideas.
             </p>
 
-            <p className="mt-4 text-sm text-primary-600 dark:text-primary-400">
+            <p className="text-primary-600 dark:text-primary-400 mt-4 text-sm">
               Project archive &rarr;
             </p>
           </Link>
@@ -109,13 +96,11 @@ export default function Home({ posts }) {
       {/* Publications */}
       <section className="py-10">
         <div className="mb-4 flex items-center justify-between">
-          <h2 className="font-serif text-2xl font-semibold">
-            Latest Publications
-          </h2>
+          <h2 className="font-serif text-2xl font-semibold">Latest Publications</h2>
 
           <Link
             href="/blog"
-            className="text-sm text-primary-600 hover:underline dark:text-primary-400"
+            className="text-primary-600 dark:text-primary-400 text-sm hover:underline"
           >
             View archive &rarr;
           </Link>
@@ -127,9 +112,7 @@ export default function Home({ posts }) {
 
         <ul className="divide-y divide-gray-200 dark:divide-gray-700">
           {!posts.length && (
-            <li className="py-8 text-gray-500">
-              Publications will appear here soon.
-            </li>
+            <li className="py-8 text-gray-500">Publications will appear here soon.</li>
           )}
 
           {posts.slice(0, MAX_DISPLAY).map((post) => {
@@ -148,7 +131,7 @@ export default function Home({ posts }) {
                   <h3 className="mt-2 font-serif text-2xl font-semibold tracking-tight">
                     <Link
                       href={`/blog/${slug}`}
-                      className="text-gray-900 hover:text-primary-600 dark:text-gray-100 dark:hover:text-primary-400"
+                      className="hover:text-primary-600 dark:hover:text-primary-400 text-gray-900 dark:text-gray-100"
                     >
                       {title}
                     </Link>
@@ -166,7 +149,7 @@ export default function Home({ posts }) {
 
                   <Link
                     href={`/blog/${slug}`}
-                    className="mt-4 inline-block text-sm font-medium text-primary-600 hover:underline dark:text-primary-400"
+                    className="text-primary-600 dark:text-primary-400 mt-4 inline-block text-sm font-medium hover:underline"
                     aria-label={`Read more: "${title}"`}
                   >
                     Continue reading &rarr;
@@ -181,7 +164,7 @@ export default function Home({ posts }) {
           <div className="mt-6 flex justify-end">
             <Link
               href="/blog"
-              className="text-sm font-medium text-primary-600 hover:underline dark:text-primary-400"
+              className="text-primary-600 dark:text-primary-400 text-sm font-medium hover:underline"
             >
               All publications &rarr;
             </Link>
