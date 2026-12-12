@@ -1,7 +1,7 @@
 const headerNavLinks = [
-  { href: '/', title: 'Home' },
   { href: '/blog', title: 'Publications' },
   { href: '/projects', title: 'Projects' },
+  { href: '/cv', title: 'CV' },
   { href: '/about', title: 'About' },
 ]
 
