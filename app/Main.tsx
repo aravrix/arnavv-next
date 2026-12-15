@@ -1,4 +1,3 @@
-import MusicMood from '@/components/MusicMood'
 import Link from '@/components/Link'
 import Tag from '@/components/Tag'
 import siteMetadata from '@/data/siteMetadata'
@@ -36,7 +35,6 @@ export default function Home({ posts }) {
             My projects &rarr;
           </Link>
         </div>
-        <MusicMood />
       </section>
 
       {/* Selected Projects */}
