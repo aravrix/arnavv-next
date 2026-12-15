@@ -39,7 +39,7 @@ function readSong(data: unknown): Song | null {
 }
 
 export default function MusicMood() {
-  const [song, setSong] = useState<Song | null>(null)
+  const [song, setSong] = useState<Song | null | undefined>(undefined)
 
   useEffect(() => {
     let pending: AbortController | undefined
@@ -74,7 +74,13 @@ export default function MusicMood() {
     }
   }, [])
 
-  if (!song) return null
+  if (!song) {
+    return (
+      <p role="status" className="mt-8 rounded-2xl border border-gray-200 p-5 dark:border-gray-700">
+        {song === undefined ? 'Checking Last.fm…' : 'No track available right now.'}
+      </p>
+    )
+  }
   const [emoji, mood] = moodFor(song)
   return (
     <a
