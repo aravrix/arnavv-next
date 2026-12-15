@@ -1,238 +1,151 @@
 ---
-title: 'The Time Machine'
-date: '2018-08-15'
-tags: ['writings', 'book', 'reflection']
+title: 'Debates for You: Building a Community Beyond the Code'
+date: '2026-12-15'
+tags: ['projects', 'technology']
 draft: false
-summary: The Time Traveller (for so it will be convenient to speak of him) was
-  expounding a recondite matter to us. His pale grey eyes shone and
-  twinkled, and his usually pale face was flushed and animated...
+summary: 'A retrospective on Debates for You, an independent digital initiative that combined structured debates, community engagement, automation and web development, and the lessons I learned from building and sustaining an online community.'
+authors: ['default']
 ---
 
-# The Time Machine by H. G. Wells
+**Author:** Arnav V.
 
-_Title_: The Time Machine
+**Project:** Debates for You (Dfyu)
 
-_Author_: H. G. Wells
+**Category:** Independent Project Retrospective
 
-_Subject_: Science Fiction
+**Project Status:** Archived
 
-_Language_: English
-
-_Source_: [Project Gutenberg](https://www.gutenberg.org/ebooks/35)
+---
 
 ## Introduction
 
-The Time Traveller (for so it will be convenient to speak of him) was
-expounding a recondite matter to us. His pale grey eyes shone and
-twinkled, and his usually pale face was flushed and animated. The fire
-burnt brightly, and the soft radiance of the incandescent lights in the
-lilies of silver caught the bubbles that flashed and passed in our
-glasses. Our chairs, being his patents, embraced and caressed us rather
-than submitted to be sat upon, and there was that luxurious
-after-dinner atmosphere, when thought runs gracefully free of the
-trammels of precision. And he put it to us in this way—marking the
-points with a lean forefinger—as we sat and lazily admired his
-earnestness over this new paradox (as we thought it) and his fecundity.
+Some ideas don’t just linger in your mind; they evoke a sense of nostalgia every time you revisit them.
 
-“You must follow me carefully. I shall have to controvert one or two
-ideas that are almost universally accepted. The geometry, for instance,
-they taught you at school is founded on a misconception.”
+This was one of the ideas I brought to life, though the project is now archived. I wouldn’t necessarily consider its gradual fading a bad thing. Looking back, I’m glad I took the initiative to experiment with an unconventional idea and bring it to life on a social messaging app.
 
-“Is not that rather a large thing to expect us to begin upon?” said
-Filby, an argumentative person with red hair.
+It all began during my summer holidays. I have always loved experimenting with things, and at the time, I was exploring what I could build using VS Code. It was quite fun to create new websites by combining my modest knowledge of HTML and CSS with AI.
 
-“I do not mean to ask you to accept anything without reasonable ground
-for it. You will soon admit as much as I need from you. You know of
-course that a mathematical line, a line of thickness _nil_, has no real
-existence. They taught you that? Neither has a mathematical plane.
-These things are mere abstractions.”
+By 2025, AI had improved considerably. I remember bawling my eyes out back in 2022–23 when AI would generate broken code, leaving me to analyse thousands of lines myself, identify the errors, and eventually fix them with the help of Stack Overflow.
 
-“That is all right,” said the Psychologist.
+Frustrating as it was at the time, those experiences taught me a great deal about troubleshooting and made the process of building something from scratch all the more rewarding.
 
-“Nor, having only length, breadth, and thickness, can a cube have a
-real existence.”
+## Phase 1: The Goal Book
 
-“There I object,” said Filby. “Of course a solid body may exist. All
-real things—”
+The first phase involved brainstorming the entire system, from its overall structure to the various roles on Discord, ranging from Debaters to Judges. It took quite a bit of time to conceptualise how everything would function together.
 
-“So most people think. But wait a moment. Can an _instantaneous_ cube
-exist?”
+During the same period, I began exploring which bots (programmed applications on Discord that perform automated tasks or respond to commands) would complement the system. I compiled a list of suitable bots, including Dyno for moderation and music bots for entertainment.
 
-“Don’t follow you,” said Filby.
+Since I wanted to create a welcoming and supportive environment rather than a toxic one, I also developed a custom bot called **Dfyu Barrel**. One of its features was designed to identify potentially concerning messages and privately share supportive resources with users.
 
-“Can a cube that does not last for any time at all, have a real
-existence?”
+The bot also integrated Gemini AI to generate discussion information at intervals of four to five minutes once the relevant command was triggered. The intention was to encourage participation and keep conversations engaging within the community.
 
-Filby became pensive. “Clearly,” the Time Traveller proceeded, “any
-real body must have extension in _four_ directions: it must have
-Length, Breadth, Thickness, and—Duration. But through a natural
-infirmity of the flesh, which I will explain to you in a moment, we
-incline to overlook this fact. There are really four dimensions, three
-which we call the three planes of Space, and a fourth, Time. There is,
-however, a tendency to draw an unreal distinction between the former
-three dimensions and the latter, because it happens that our
-consciousness moves intermittently in one direction along the latter
-from the beginning to the end of our lives.”
+## Phase 2: The Mechanism
 
-“That,” said a very young man, making spasmodic efforts to relight his
-cigar over the lamp; “that . . . very clear indeed.”
+With the goal now established, I needed to put more effort into figuring out how the debates would actually be conducted. I decided to introduce two distinct responsibilities: judging the debates and keeping track of the points awarded to each participant.
 
-“Now, it is very remarkable that this is so extensively overlooked,”
-continued the Time Traveller, with a slight accession of cheerfulness.
-“Really this is what is meant by the Fourth Dimension, though some
-people who talk about the Fourth Dimension do not know they mean it. It
-is only another way of looking at Time. _There is no difference between
-Time and any of the three dimensions of Space except that our
-consciousness moves along it_. But some foolish people have got hold of
-the wrong side of that idea. You have all heard what they have to say
-about this Fourth Dimension?”
+Now, you may wonder, how were these debates conducted? Well, the process was pretty straightforward.
 
-“_I_ have not,” said the Provincial Mayor.
+I initially created a role known as “Judges”. Members with this role were responsible for observing the entire debate and delivering their verdict at the end. However, over time, the responsibilities of this role began to overlap with those of the “Moderator” role.
 
-“It is simply this. That Space, as our mathematicians have it, is
-spoken of as having three dimensions, which one may call Length,
-Breadth, and Thickness, and is always definable by reference to three
-planes, each at right angles to the others. But some philosophical
-people have been asking why _three_ dimensions particularly—why not
-another direction at right angles to the other three?—and have even
-tried to construct a Four-Dimensional geometry. Professor Simon Newcomb
-was expounding this to the New York Mathematical Society only a month
-or so ago. You know how on a flat surface, which has only two
-dimensions, we can represent a figure of a three-dimensional solid, and
-similarly they think that by models of three dimensions they could
-represent one of four—if they could master the perspective of the
-thing. See?”
+### Announcing the Debates
 
-“I think so,” murmured the Provincial Mayor; and, knitting his brows,
-he lapsed into an introspective state, his lips moving as one who
-repeats mystic words. “Yes, I think I see it now,” he said after some
-time, brightening in a quite transitory manner.
+Either the co-founder or I would draft an announcement in the announcements channel. It contained all the relevant information about the upcoming debate, with the timings mentioned in GMT to accommodate our international audience.
 
-“Well, I do not mind telling you I have been at work upon this geometry
-of Four Dimensions for some time. Some of my results are curious. For
-instance, here is a portrait of a man at eight years old, another at
-fifteen, another at seventeen, another at twenty-three, and so on. All
-these are evidently sections, as it were, Three-Dimensional
-representations of his Four-Dimensioned being, which is a fixed and
-unalterable thing.
+Interested members could contact either us or the moderators to enrol as participants.
 
-“Scientific people,” proceeded the Time Traveller, after the pause
-required for the proper assimilation of this, “know very well that Time
-is only a kind of Space. Here is a popular scientific diagram, a
-weather record. This line I trace with my finger shows the movement of
-the barometer. Yesterday it was so high, yesterday night it fell, then
-this morning it rose again, and so gently upward to here. Surely the
-mercury did not trace this line in any of the dimensions of Space
-generally recognised? But certainly it traced such a line, and that
-line, therefore, we must conclude, was along the Time-Dimension.”
+Once selected on a first-come, first-served basis, the participants were temporarily assigned the “Next Debaters” role.
 
-“But,” said the Medical Man, staring hard at a coal in the fire, “if
-Time is really only a fourth dimension of Space, why is it, and why has
-it always been, regarded as something different? And why cannot we move
-in Time as we move about in the other dimensions of Space?”
+### Conducting the Debates
 
-The Time Traveller smiled. “Are you so sure we can move freely in
-Space? Right and left we can go, backward and forward freely enough,
-and men always have done so. I admit we move freely in two dimensions.
-But how about up and down? Gravitation limits us there.”
+Thirty minutes before the scheduled debate, participants were assigned the “Present Debater” role, while their “Next Debaters” role was removed.
 
-“Not exactly,” said the Medical Man. “There are balloons.”
+This gave them permission to send messages in the designated debate channel, where regular members could only spectate.
 
-“But before the balloons, save for spasmodic jumping and the
-inequalities of the surface, man had no freedom of vertical movement.”
+### The Point System
 
-“Still they could move a little up and down,” said the Medical Man.
+To make the debates more interactive, spectators could award points to arguments they found convincing by reacting to messages with the 1️⃣ emoji.
 
-“Easier, far easier down than up.”
+For instance, if two spectators reacted to the same argument using this emoji, the debater would earn two points.
 
-“And you cannot move at all in Time, you cannot get away from the
-present moment.”
+Another role, known as the “Recorder”, was responsible for keeping track of these points and periodically updating the participants on their scores.
 
-“My dear sir, that is just where you are wrong. That is just where the
-whole world has gone wrong. We are always getting away from the present
-moment. Our mental existences, which are immaterial and have no
-dimensions, are passing along the Time-Dimension with a uniform
-velocity from the cradle to the grave. Just as we should travel _down_
-if we began our existence fifty miles above the earth’s surface.”
+At the conclusion of the debate, the Judge would deliver the final verdict and announce the winner.
 
-“But the great difficulty is this,” interrupted the Psychologist. ’You
-_can_ move about in all directions of Space, but you cannot move about
-in Time.”
+### A Limitation of the Scoring System
 
-“That is the germ of my great discovery. But you are wrong to say that
-we cannot move about in Time. For instance, if I am recalling an
-incident very vividly I go back to the instant of its occurrence: I
-become absent-minded, as you say. I jump back for a moment. Of course
-we have no means of staying back for any length of Time, any more than
-a savage or an animal has of staying six feet above the ground. But a
-civilised man is better off than the savage in this respect. He can go
-up against gravitation in a balloon, and why should he not hope that
-ultimately he may be able to stop or accelerate his drift along the
-Time-Dimension, or even turn about and travel the other way?”
+Looking back, however, I recognise a potential flaw in this scoring system. Although it encouraged audience participation, it was susceptible to popularity bias.
 
-“Oh, _this_,” began Filby, “is all—”
+Spectators could favour a particular debater based on personal preferences or agreement with their stance rather than the strength of their arguments.
 
-“Why not?” said the Time Traveller.
+If I were to redesign the system today, I would introduce a more structured evaluation framework that considers:
 
-“It’s against reason,” said Filby.
+- Quality of arguments
+- Supporting evidence
+- Logical consistency
+- Effectiveness of rebuttals
 
-“What reason?” said the Time Traveller.
+I would also separate audience preferences from the formal evaluation, allowing spectators to remain actively involved without compromising the fairness of the judging process.
 
-“You can show black is white by argument,” said Filby, “but you will
-never convince me.”
+## Phase 3: The Reward
 
-“Possibly not,” said the Time Traveller. “But now you begin to see the
-object of my investigations into the geometry of Four Dimensions. Long
-ago I had a vague inkling of a machine—”
+Once a debate had concluded and the winner was announced, I would issue digitally verifiable certificates. Throughout the project's active period, a total of **15 certificates** were issued.
 
-“To travel through Time!” exclaimed the Very Young Man.
+Interestingly, the certificate verification system remains accessible to this day, despite the project being archived.
 
-“That shall travel indifferently in any direction of Space and Time, as
-the driver determines.”
+You can explore the Certificate Verification System by entering `ABM005` as a sample certificate ID.
 
-Filby contented himself with laughter.
+Each certificate featured the signatures of both the co-founder and me. To enhance authenticity and transparency, the verification system also displayed the date of issuance, allowing recipients and third parties to verify certificates against their corresponding records.
 
-“But I have experimental verification,” said the Time Traveller.
+The idea was to provide participants with something tangible that acknowledged their efforts and achievements beyond the confines of a Discord server.
 
-“It would be remarkably convenient for the historian,” the Psychologist
-suggested. “One might travel back and verify the accepted account of
-the Battle of Hastings, for instance!”
+## Phase 4: The Website
 
-“Don’t you think you would attract attention?” said the Medical Man.
-“Our ancestors had no great tolerance for anachronisms.”
+The final phase of the project involved developing a website that complemented the Discord server. I wanted the project to extend beyond a social messaging platform and have an independent space where its activities could be documented and accessed.
 
-“One might get one’s Greek from the very lips of Homer and Plato,” the
-Very Young Man thought.
+The Discord server also had a survey system, through which a bot was used to conduct surveys among community members. The results were subsequently published on the website.
 
-“In which case they would certainly plough you for the Little-go. The
-German scholars have improved Greek so much.”
+Additionally, AI-generated summaries of debates were uploaded, allowing individuals who had missed the discussions to gain an overview of the arguments presented.
 
-“Then there is the future,” said the Very Young Man. “Just think! One
-might invest all one’s money, leave it to accumulate at interest, and
-hurry on ahead!”
+### The News Section
 
-“To discover a society,” said I, “erected on a strictly communistic
-basis.”
+The website also featured a news section, although it remained largely underutilised, with only one article being published.
 
-“Of all the wild extravagant theories!” began the Psychologist.
+Looking back at that article, I recognise that its reporting contained noticeable political biases. Coming from the region affected by the conflict, my personal experiences and perspectives may have influenced the way I presented the events. However, this does not excuse the lack of impartiality in the reporting.
 
-“Yes, so it seemed to me, and so I never talked of it until—”
+If I were writing that article today, I would approach it differently. I would use more politically neutral terminology, acknowledge differing perspectives, distinguish factual reporting from personal interpretation, and blur or omit graphic imagery out of consideration for readers.
 
-“Experimental verification!” cried I. “You are going to verify _that_?”
+As part of this retrospective, I have also proposed a **Bias-o-Meter** to acknowledge potential biases and make my editorial perspective more transparent to readers.
 
-“The experiment!” cried Filby, who was getting brain-weary.
+While such a mechanism cannot guarantee political neutrality, it serves as an acknowledgement of the limitations of my perspective and the importance of critically examining one's own work.
 
-“Let’s see your experiment anyhow,” said the Psychologist, “though it’s
-all humbug, you know.”
+## Why Was the Project Archived?
 
-The Time Traveller smiled round at us. Then, still smiling faintly, and
-with his hands deep in his trousers pockets, he walked slowly out of
-the room, and we heard his slippers shuffling down the long passage to
-his laboratory.
+The decision to archive Debates for You did not stem from a lack of interest in the project. Rather, internal conflicts among server members, coupled with academic commitments, gradually affected the functioning of the community.
 
-The Psychologist looked at us. “I wonder what he’s got?”
+The project was launched in January, which coincided with the peak examination period. Consequently, maintaining consistent participation and managing the community became increasingly difficult.
 
-“Some sleight-of-hand trick or other,” said the Medical Man, and Filby
-tried to tell us about a conjuror he had seen at Burslem, but before he
-had finished his preface the Time Traveller came back, and Filby’s
-anecdote collapsed.
+Over time, these circumstances led to a gradual decline in activity, eventually resulting in the project being archived.
+
+Looking back, this experience taught me that building a community and sustaining one are two entirely different challenges.
+
+While technical development was largely within my control, maintaining a healthy community required effective conflict resolution, consistent engagement and long-term commitment.
+
+Perhaps that was one of the most valuable lessons this project left me with.
+
+## A Final Reflection
+
+Although Debates for You is now archived, I do not see its conclusion as a failure.
+
+From brainstorming an idea during my summer holidays to building a community, developing bots, designing a debate system and creating a website, the project was an exercise in curiosity, experimentation and independent learning.
+
+Looking back, there are several things I would do differently today. The project had its imperfections, but recognising them is perhaps just as valuable as recognising its accomplishments.
+
+> Not every project needs to live forever to have served a meaningful purpose. Some become archives of who we once were, what we believed in, and how far we have come.
+
+While this chapter remains closed, the curiosity that brought it to life does not.
+
+*Bella ciao, for now.*
+
+**Long live rebellious voices, curious minds, and the courage to question.**
+
+
